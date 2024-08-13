@@ -210,7 +210,7 @@ export class DashboardPage extends PureComponent<Props, State> {
       return;
     }
 
-    // Return if the "Add panel" exists already
+    // Return if the "Добавить виджет" exists already
     if (dashboard.panels.length > 0 && dashboard.panels[0].type === 'add-panel') {
       return;
     }
@@ -218,7 +218,7 @@ export class DashboardPage extends PureComponent<Props, State> {
     dashboard.addPanel({
       type: 'add-panel',
       gridPos: { x: 0, y: 0, w: 12, h: 8 },
-      title: 'Panel Title',
+      title: 'Заголовок виджета',
     });
 
     // scroll to top after adding panel

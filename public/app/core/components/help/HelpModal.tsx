@@ -12,9 +12,9 @@ export class HelpModal extends React.PureComponent {
       { keys: ['esc'], description: 'Exit edit/setting views' },
     ],
     Dashboard: [
-      { keys: ['mod+s'], description: 'Save dashboard' },
+      { keys: ['mod+s'], description: 'Сохранить приборную панель' },
       { keys: ['d', 'r'], description: 'Refresh all panels' },
-      { keys: ['d', 's'], description: 'Dashboard settings' },
+      { keys: ['d', 's'], description: 'Настройки приборной панели' },
       { keys: ['d', 'v'], description: 'Toggle in-active / view mode' },
       { keys: ['d', 'k'], description: 'Toggle kiosk mode (hides top nav)' },
       { keys: ['d', 'E'], description: 'Expand all rows' },

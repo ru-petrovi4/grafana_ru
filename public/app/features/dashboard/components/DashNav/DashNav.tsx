@@ -195,7 +195,12 @@ class DashNav extends PureComponent<Props> {
     const snapshotUrl = snapshot && snapshot.originalUrl;
     const buttons: ReactNode[] = [];
     const tvButton = (
-      <ToolbarButton tooltip="Cycle view mode" icon="monitor" onClick={this.onToggleTVMode} key="tv-button" />
+      <ToolbarButton
+        tooltip="Переключить режим отображения"
+        icon="monitor"
+        onClick={this.onToggleTVMode}
+        key="tv-button"
+      />
     );
 
     let timeControls: React.ReactNode | null;
@@ -220,12 +225,14 @@ class DashNav extends PureComponent<Props> {
     }
 
     if (canEdit && !isFullscreen) {
-      buttons.push(<ToolbarButton tooltip="Add panel" icon="panel-add" onClick={onAddPanel} key="button-panel-add" />);
+      buttons.push(
+        <ToolbarButton tooltip="Добавить виджет" icon="panel-add" onClick={onAddPanel} key="button-panel-add" />
+      );
       buttons.push(
         <ModalsController key="button-save">
           {({ showModal, hideModal }) => (
             <ToolbarButton
-              tooltip="Save dashboard"
+              tooltip="Сохранить приборную панель"
               icon="save"
               onClick={() => {
                 showModal(SaveDashboardModalProxy, {
@@ -252,7 +259,12 @@ class DashNav extends PureComponent<Props> {
 
     if (showSettings) {
       buttons.push(
-        <ToolbarButton tooltip="Dashboard settings" icon="cog" onClick={this.onOpenSettings} key="button-settings" />
+        <ToolbarButton
+          tooltip="Настройки приборной панели"
+          icon="cog"
+          onClick={this.onOpenSettings}
+          key="button-settings"
+        />
       );
     }
 

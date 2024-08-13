@@ -43,7 +43,7 @@
       ],
       "timeFrom": null,
       "timeShift": null,
-      "title": "Panel Title",
+      "title": "Заголовок виджета",
       "type": "text"
     },
     {
@@ -396,7 +396,7 @@
       "timeFrom": null,
       "timeRegions": [],
       "timeShift": null,
-      "title": "Panel Title",
+      "title": "Заголовок виджета",
       "tooltip": {
         "shared": true,
         "sort": 0,

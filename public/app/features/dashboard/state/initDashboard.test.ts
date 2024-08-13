@@ -69,7 +69,7 @@ function describeInitScenario(description: string, scenarioFn: ScenarioFn) {
             {
               type: 'add-panel',
               gridPos: { x: 0, y: 0, w: 12, h: 9 },
-              title: 'Panel Title',
+              title: 'Заголовок виджета',
               id: 2,
               targets: [
                 {

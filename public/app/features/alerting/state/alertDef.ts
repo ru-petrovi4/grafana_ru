@@ -55,7 +55,7 @@ const reducerTypes = [
 
 const noDataModes = [
   { text: 'Alerting', value: 'alerting' },
-  { text: 'No Data', value: 'no_data' },
+  { text: 'Нет данных', value: 'no_data' },
   { text: 'Keep Last State', value: 'keep_state' },
   { text: 'Ok', value: 'ok' },
 ];
@@ -88,7 +88,7 @@ function getStateDisplayModel(state: string) {
     }
     case 'no_data': {
       return {
-        text: 'NO DATA',
+        text: 'Нет данных',
         iconClass: 'question-circle',
         stateClass: 'alert-state-warning',
       };

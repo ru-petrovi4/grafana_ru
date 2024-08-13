@@ -81,7 +81,7 @@ export class GrafanaBootConfig implements GrafanaConfig {
       datasources: {},
       windowTitlePrefix: 'Grafana - ',
       panels: {},
-      newPanelTitle: 'Panel Title',
+      newPanelTitle: 'Заголовок виджета',
       playlist_timespan: '1m',
       unsaved_changes_warning: true,
       appUrl: '',

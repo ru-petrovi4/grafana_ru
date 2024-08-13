@@ -27,9 +27,9 @@ describe('BarGaugePanel', () => {
       state: LoadingState.Done,
     });
 
-    it('should render with title "No data"', () => {
+    it('should render with title "Нет данных"', () => {
       const displayValue = wrapper.find(`div[aria-label="${valueSelector}"]`).text();
-      expect(displayValue).toBe('No data');
+      expect(displayValue).toBe('Нет данных');
     });
   });
 
@@ -48,7 +48,7 @@ describe('BarGaugePanel', () => {
       state: LoadingState.Done,
     });
 
-    it('should render with title "No data"', () => {
+    it('should render with title "Нет данных"', () => {
       const displayValue = wrapper.find(`div[aria-label="${valueSelector}"]`).text();
       expect(displayValue).toBe('100');
     });

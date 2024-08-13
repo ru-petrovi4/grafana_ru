@@ -275,7 +275,7 @@ export class GraphCtrl extends MetricsPanelCtrl {
       }
 
       return {
-        title: 'No data',
+        title: 'Нет данных',
         tip: 'No data returned from query',
       };
     }

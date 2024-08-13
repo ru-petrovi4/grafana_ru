@@ -111,7 +111,7 @@ export function restore(version: any, restoredFrom?: any): any {
                 thresholds: [],
                 timeFrom: null,
                 timeShift: null,
-                title: 'Panel Title',
+                title: 'Заголовок виджета',
                 tooltip: {
                   shared: true,
                   sort: 0,

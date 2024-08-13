@@ -14,14 +14,14 @@ describe('TimePickerContent', () => {
   describe('Wide Screen', () => {
     it('renders with history', () => {
       renderComponent({ value: absoluteValue, history });
-      expect(screen.queryByText(/recently used absolute ranges/i)).toBeInTheDocument();
+      expect(screen.queryByText(/Недавно использованные/i)).toBeInTheDocument();
       expect(screen.queryByText(/2019-12-17 07:48:27 to 2019-12-17 07:49:27/i)).toBeInTheDocument();
       expect(screen.queryByText(/2019-10-18 07:50:27 to 2019-10-18 07:51:27/i)).toBeInTheDocument();
     });
 
     it('renders with empty history', () => {
       renderComponent({ value: absoluteValue });
-      expect(screen.queryByText(/recently used absolute ranges/i)).not.toBeInTheDocument();
+      expect(screen.queryByText(/Недавно использованные/i)).not.toBeInTheDocument();
       expect(
         screen.queryByText(
           /it looks like you haven't used this time picker before\. as soon as you enter some time intervals, recently used intervals will appear here\./i
@@ -31,21 +31,21 @@ describe('TimePickerContent', () => {
 
     it('renders without history', () => {
       renderComponent({ value: absoluteValue, history, showHistory: false });
-      expect(screen.queryByText(/recently used absolute ranges/i)).not.toBeInTheDocument();
+      expect(screen.queryByText(/Недавно использованные/i)).not.toBeInTheDocument();
       expect(screen.queryByText(/2019-12-17 07:48:27 to 2019-12-17 07:49:27/i)).not.toBeInTheDocument();
       expect(screen.queryByText(/2019-10-18 07:50:27 to 2019-10-18 07:51:27/i)).not.toBeInTheDocument();
     });
 
     it('renders with relative picker', () => {
       renderComponent({ value: absoluteValue });
-      expect(screen.queryByText(/relative time ranges/i)).toBeInTheDocument();
-      expect(screen.queryByText(/other quick ranges/i)).toBeInTheDocument();
+      expect(screen.queryByText(/Относительные диапазоны/i)).toBeInTheDocument();
+      expect(screen.queryByText(/Другие диапазоны/i)).toBeInTheDocument();
     });
 
     it('renders without relative picker', () => {
       renderComponent({ value: absoluteValue, hideQuickRanges: true });
-      expect(screen.queryByText(/relative time ranges/i)).not.toBeInTheDocument();
-      expect(screen.queryByText(/other quick ranges/i)).not.toBeInTheDocument();
+      expect(screen.queryByText(/Относительные диапазоны/i)).not.toBeInTheDocument();
+      expect(screen.queryByText(/Другие диапазоны/i)).not.toBeInTheDocument();
     });
 
     it('renders with timezone picker', () => {
@@ -62,14 +62,14 @@ describe('TimePickerContent', () => {
   describe('Narrow Screen', () => {
     it('renders with history', () => {
       renderComponent({ value: absoluteValue, history, isFullscreen: false });
-      expect(screen.queryByText(/recently used absolute ranges/i)).toBeInTheDocument();
+      expect(screen.queryByText(/Недавно использованные/i)).toBeInTheDocument();
       expect(screen.queryByText(/2019-12-17 07:48:27 to 2019-12-17 07:49:27/i)).toBeInTheDocument();
       expect(screen.queryByText(/2019-10-18 07:50:27 to 2019-10-18 07:51:27/i)).toBeInTheDocument();
     });
 
     it('renders with empty history', () => {
       renderComponent({ value: absoluteValue, isFullscreen: false });
-      expect(screen.queryByText(/recently used absolute ranges/i)).not.toBeInTheDocument();
+      expect(screen.queryByText(/Недавно использованные/i)).not.toBeInTheDocument();
       expect(
         screen.queryByText(
           /it looks like you haven't used this time picker before\. as soon as you enter some time intervals, recently used intervals will appear here\./i
@@ -79,20 +79,20 @@ describe('TimePickerContent', () => {
 
     it('renders without history', () => {
       renderComponent({ value: absoluteValue, isFullscreen: false, history, showHistory: false });
-      expect(screen.queryByText(/recently used absolute ranges/i)).not.toBeInTheDocument();
+      expect(screen.queryByText(/Недавно использованные/i)).not.toBeInTheDocument();
       expect(screen.queryByText(/2019-12-17 07:48:27 to 2019-12-17 07:49:27/i)).not.toBeInTheDocument();
       expect(screen.queryByText(/2019-10-18 07:50:27 to 2019-10-18 07:51:27/i)).not.toBeInTheDocument();
     });
 
     it('renders with relative picker', () => {
       renderComponent({ value: absoluteValue, isFullscreen: false });
-      expect(screen.queryByText(/relative time ranges/i)).toBeInTheDocument();
+      expect(screen.queryByText(/Относительные диапазоны/i)).toBeInTheDocument();
       expect(screen.queryByText(/other quick ranges/i)).toBeInTheDocument();
     });
 
     it('renders without relative picker', () => {
       renderComponent({ value: absoluteValue, isFullscreen: false, hideQuickRanges: true });
-      expect(screen.queryByText(/relative time ranges/i)).not.toBeInTheDocument();
+      expect(screen.queryByText(/Относительные диапазоны/i)).not.toBeInTheDocument();
       expect(screen.queryByText(/other quick ranges/i)).not.toBeInTheDocument();
     });
 

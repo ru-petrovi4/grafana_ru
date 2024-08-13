@@ -72,7 +72,7 @@ export const AddPanelWidgetUnconnected: React.FC<Props> = ({ panel, dashboard, u
 
     const newPanel: Partial<PanelModel> = {
       type: 'graph',
-      title: 'Panel Title',
+      title: 'Заголовок виджета',
       gridPos: { x: gridPos.x, y: gridPos.y, w: gridPos.w, h: gridPos.h },
     };
 
@@ -94,7 +94,7 @@ export const AddPanelWidgetUnconnected: React.FC<Props> = ({ panel, dashboard, u
 
     const newPanel: any = {
       type: panelPluginInfo.id,
-      title: 'Panel Title',
+      title: 'Заголовок виджета',
       gridPos: {
         x: gridPos.x,
         y: gridPos.y,
@@ -130,7 +130,7 @@ export const AddPanelWidgetUnconnected: React.FC<Props> = ({ panel, dashboard, u
   const onCreateNewRow = () => {
     const newRow: any = {
       type: 'row',
-      title: 'Row title',
+      title: 'Заголовок ряда',
       gridPos: { x: 0, y: 0 },
     };
 
@@ -144,7 +144,7 @@ export const AddPanelWidgetUnconnected: React.FC<Props> = ({ panel, dashboard, u
   return (
     <div className={cx('panel-container', styles.wrapper)}>
       <AddPanelWidgetHandle onCancel={onCancelAddPanel} onBack={addPanelView ? onBack : undefined} styles={styles}>
-        {addPanelView ? 'Add panel from panel library' : 'Add panel'}
+        {addPanelView ? 'Добавить виджет из библиотеки' : 'Добавить виджет'}
       </AddPanelWidgetHandle>
       {addPanelView ? (
         <LibraryPanelsView
@@ -158,11 +158,11 @@ export const AddPanelWidgetUnconnected: React.FC<Props> = ({ panel, dashboard, u
           <div className={styles.actionsRow}>
             <div onClick={() => onCreateNewPanel()} aria-label={selectors.pages.AddDashboard.addNewPanel}>
               <Icon name="file-blank" size="xl" />
-              Add an empty panel
+              Добавить пустой виджет
             </div>
             <div onClick={onCreateNewRow}>
               <Icon name="wrap-text" size="xl" />
-              Add a new row
+              Добавить ряд
             </div>
           </div>
           {(config.featureToggles.panelLibrary || copiedPanelPlugins.length === 1) && (

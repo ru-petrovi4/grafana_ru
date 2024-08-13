@@ -101,7 +101,7 @@ export const configurePanel = (config: PartialAddPanelConfig | PartialEditPanelC
         e2e.components.Panels.Panel.title(panelTitle).click();
         e2e.components.Panels.Panel.headerItems('Edit').click();
       } else {
-        e2e.components.PageToolbar.item('Add panel').click();
+        e2e.components.PageToolbar.item('Добавить виджет').click();
         e2e.pages.AddDashboard.addNewPanel().click();
       }
     }
@@ -145,7 +145,7 @@ export const configurePanel = (config: PartialAddPanelConfig | PartialEditPanelC
         if (changeTitle) {
           openOptionsGroup('settings');
           getOptionsGroup('settings')
-            .find('[value="Panel Title"]')
+            .find('[value="Заголовок виджета"]')
             .scrollIntoView()
             .clear()
             .type(panelTitle as string);
@@ -181,7 +181,7 @@ export const configurePanel = (config: PartialAddPanelConfig | PartialEditPanelC
     // @todo enable when plugins have this implemented
     //e2e.components.QueryEditorRow.actionButton('Disable/enable query').click();
     //e2e().wait('@chartData');
-    //e2e.components.Panels.Panel.containerByTitle(panelTitle).find('.panel-content').contains('No data');
+    //e2e.components.Panels.Panel.containerByTitle(panelTitle).find('.panel-content').contains('Нет данных');
     //e2e.components.QueryEditorRow.actionButton('Disable/enable query').click();
     //e2e().wait('@chartData');
 

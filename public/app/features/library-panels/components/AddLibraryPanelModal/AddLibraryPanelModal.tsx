@@ -34,7 +34,7 @@ export const AddLibraryPanelModal: React.FC<Props> = ({ isOpen = false, panel, i
             saveLibraryPanel(panel, folderId!).then(() => props.onDismiss());
           }}
         >
-          Add panel to the panel library
+          Добавить виджет из библиотеки
         </Button>
         <Button variant="secondary" onClick={props.onDismiss}>
           Cancel

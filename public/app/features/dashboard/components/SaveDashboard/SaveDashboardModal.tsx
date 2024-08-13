@@ -23,7 +23,7 @@ export const SaveDashboardModal: React.FC<SaveDashboardModalProps> = ({ dashboar
       {!state.error && (
         <Modal
           isOpen={true}
-          title="Save dashboard"
+          title="Сохранить приборную панель"
           icon="copy"
           onDismiss={onDismiss}
           className={css`

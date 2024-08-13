@@ -64,7 +64,7 @@ export const PanelOptionsTab: FC<Props> = ({
   // First common panel settings Title, description
   elements.push(
     <OptionsGroup title="Settings" id="Panel settings" key="Panel settings">
-      <Field label="Panel title">
+      <Field label="Заголовок виджета">
         <Input defaultValue={panel.title} onBlur={(e) => onPanelConfigChange('title', e.currentTarget.value)} />
       </Field>
       <Field label="Description" description="Panel description supports markdown and links.">

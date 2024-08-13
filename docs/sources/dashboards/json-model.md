@@ -82,7 +82,7 @@ Panels are the building blocks of a dashboard. It consists of data source querie
 "panels": [
   {
     "type": "text",
-    "title": "Panel Title",
+    "title": "Заголовок виджета",
     "gridPos": {
       "x": 0,
       "y": 0,

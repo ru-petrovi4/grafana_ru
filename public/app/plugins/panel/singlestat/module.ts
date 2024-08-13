@@ -185,7 +185,7 @@ class SingleStatCtrl extends MetricsPanelCtrl {
         field: {
           config: {
             mappings: convertOldAngularValueMapping(this.panel),
-            noValue: 'No Data',
+            noValue: 'Нет данных',
           },
         },
         theme: config.theme,

@@ -26,7 +26,7 @@
         "y": 0
       },
       "id": 9,
-      "title": "Row title",
+      "title": "Заголовок ряда",
       "type": "row"
     },
     {
@@ -116,7 +116,7 @@
       ],
       "timeFrom": null,
       "timeShift": null,
-      "title": "Panel Title",
+      "title": "Заголовок виджета",
       "tooltip": {
         "shared": true,
         "sort": 0,
@@ -163,7 +163,7 @@
       "show": "current",
       "sortOrder": 1,
       "stateFilter": [],
-      "title": "Panel Title",
+      "title": "Заголовок виджета",
       "type": "alertlist"
     },
     {
@@ -419,7 +419,7 @@
           ]
         }
       ],
-      "title": "Row title",
+      "title": "Заголовок ряда",
       "type": "row"
     },
     {
@@ -430,7 +430,7 @@
         "y": 11
       },
       "id": 4,
-      "title": "Row title",
+      "title": "Заголовок ряда",
       "type": "row"
     },
     {

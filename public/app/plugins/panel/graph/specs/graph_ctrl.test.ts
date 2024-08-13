@@ -107,7 +107,7 @@ describe('GraphCtrl', () => {
     });
 
     it('should set datapointsCount warning', () => {
-      expect(ctx.ctrl.dataWarning.title).toBe('No data');
+      expect(ctx.ctrl.dataWarning.title).toBe('Нет данных');
     });
   });
 

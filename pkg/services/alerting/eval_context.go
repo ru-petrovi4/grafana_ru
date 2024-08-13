@@ -70,7 +70,7 @@ func (c *EvalContext) GetStateModel() *StateDescription {
 	case models.AlertStateNoData:
 		return &StateDescription{
 			Color: "#888888",
-			Text:  "No Data",
+			Text:  "Нет данных",
 		}
 	case models.AlertStateAlerting:
 		return &StateDescription{

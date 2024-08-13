@@ -171,7 +171,7 @@ Content-Length: 78
                 "timeFrom": null,
                 "timeRegions": [],
                 "timeShift": null,
-                "title": "Panel Title",
+                "title": "Заголовок виджета",
                 "tooltip": {
                     "shared": true,
                     "sort": 0,
