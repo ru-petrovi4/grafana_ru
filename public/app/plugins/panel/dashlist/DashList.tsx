@@ -115,12 +115,12 @@ export function DashList(props: PanelProps<DashListOptions>) {
 
   const dashboardGroups: DashboardGroup[] = [
     {
-      header: 'Starred dashboards',
+      header: 'Отмеченные приборные панели',
       dashboards: starredDashboards,
       show: showStarred,
     },
     {
-      header: 'Recently viewed dashboards',
+      header: 'Недавние приборные панели',
       dashboards: recentDashboards,
       show: showRecentlyViewed,
     },
