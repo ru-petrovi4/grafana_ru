@@ -69,7 +69,7 @@ export class NewDashboardCtrl {
           folderId: Number($routeParams.folderId),
         },
         dashboard: {
-          title: 'New dashboard',
+          title: 'Новая приборная панель',
           panels: [
             {
               type: 'add-panel',

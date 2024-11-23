@@ -252,7 +252,7 @@ function getNewDashboardModelData(urlFolderId?: string): any {
       folderId: 0,
     },
     dashboard: {
-      title: 'New dashboard',
+      title: 'Новая приборная панель',
       panels: [
         {
           type: 'add-panel',

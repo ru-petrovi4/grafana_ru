@@ -308,30 +308,34 @@ export class PanelEditorUnconnected extends PureComponent<Props> {
         title="Open dashboard settings"
         key="settings"
       />,
-      <ToolbarButton onClick={this.onDiscard} title="Undo all changes" key="discard">
-        Discard
+      <ToolbarButton onClick={this.onDiscard} title="Отменить все изменения" key="discard">
+        Отменить изменения
       </ToolbarButton>,
       this.props.panel.libraryPanel ? (
         <ToolbarButton
           onClick={this.onSaveLibraryPanel}
           variant="primary"
-          title="Apply changes and save library panel"
+          title="Применить изменения и сохранить библиотечный виджет"
           key="save-panel"
         >
-          Save library panel
+          Сохранить библиотечный виджет
         </ToolbarButton>
       ) : (
-        <ToolbarButton onClick={this.onSaveDashboard} title="Apply changes and save dashboard" key="save">
-          Save
+        <ToolbarButton
+          onClick={this.onSaveDashboard}
+          title="Применить изменения и сохранить приборную панель"
+          key="save"
+        >
+          Сохранить
         </ToolbarButton>
       ),
       <ToolbarButton
         onClick={this.props.exitPanelEditor}
         variant="primary"
-        title="Apply changes and go back to dashboard"
+        title="Применить изменения и перейти в приборную панель"
         key="apply"
       >
-        Apply
+        Применить
       </ToolbarButton>,
     ];
 

@@ -63,7 +63,7 @@ describe('Manage dashboards reducer', () => {
         {
           id: 4072,
           uid: 'OzAIf_rWz',
-          title: 'New dashboard Copy 3',
+          title: 'Новая приборная панель Copy 3',
           type: 'dash-db',
           isStarred: false,
         },

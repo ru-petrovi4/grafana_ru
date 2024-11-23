@@ -90,7 +90,7 @@ Try hovering or zooming on the panel below!
 
 This feature makes it easy to include interactive visualizations from your Grafana instance anywhere you want.
 
-## New dashboard top header
+## Новая приборная панель top header
 
 The top header has gotten a major streamlining in Grafana V2.0.
 

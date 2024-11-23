@@ -101,7 +101,7 @@ export const ManageDashboards: FC<Props & ConnectProps & DispatchProps> = memo((
             inputClassName="gf-form-input width-20"
             value={query.query}
             onChange={onQueryChange}
-            placeholder={'Search dashboards by name'}
+            placeholder={'Поиск приборных панелей'}
           />
           <DashboardActions isEditor={isEditor} canEdit={hasEditPermissionInFolders || canSave} folderId={folderId} />
         </HorizontalGroup>

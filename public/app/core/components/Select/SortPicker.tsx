@@ -31,7 +31,7 @@ export const SortPicker: FC<Props> = ({ onChange, value, placeholder }) => {
       onChange={onChange}
       value={selected?.length ? selected : null}
       options={options}
-      placeholder={placeholder ?? `Упорядочить по (по умолчанию ${DEFAULT_SORT.label})`}
+      placeholder={placeholder ?? `Упорядоч. по (${DEFAULT_SORT.label})`}
       prefix={<Icon name={(value?.includes('asc') ? 'sort-amount-up' : 'sort-amount-down') as IconName} />}
     />
   ) : null;

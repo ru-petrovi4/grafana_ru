@@ -25,7 +25,7 @@ export const SaveDashboardButton: React.FC<SaveDashboardButtonProps> = ({ dashbo
             }}
             aria-label={selectors.pages.Dashboard.Settings.General.saveDashBoard}
           >
-            Save dashboard
+            Сохранить
           </Button>
         );
       }}
@@ -54,7 +54,7 @@ export const SaveDashboardAsButton: React.FC<SaveDashboardButtonProps & { varian
               variant={variant}
               aria-label={selectors.pages.Dashboard.Settings.General.saveAsDashBoard}
             >
-              Save As...
+              Сохранить как...
             </Button>
           </FullWidthButtonContainer>
         );

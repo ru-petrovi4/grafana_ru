@@ -185,7 +185,7 @@ describeInitScenario('Initializing new dashboard', (ctx) => {
 
   it('Should send action dashboardInitCompleted', () => {
     expect(ctx.actions[8].type).toBe(dashboardInitCompleted.type);
-    expect(ctx.actions[8].payload.title).toBe('New dashboard');
+    expect(ctx.actions[8].payload.title).toBe('Новая приборная панель');
   });
 
   it('Should initialize services', () => {

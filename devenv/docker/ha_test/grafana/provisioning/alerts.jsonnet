@@ -171,7 +171,7 @@ local alertDashboardTemplate = {
     ]
   },
   "timezone": "",
-  "title": "New dashboard",
+  "title": "Новая приборная панель",
   "uid": null,
   "version": 0
 };

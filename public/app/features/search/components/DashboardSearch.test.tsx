@@ -38,7 +38,7 @@ describe('DashboardSearch', () => {
   it('should call search api with default query when initialised', async () => {
     setup();
 
-    await waitFor(() => screen.getByPlaceholderText('Search dashboards by name'));
+    await waitFor(() => screen.getByPlaceholderText('Поиск приборных панелей'));
 
     expect(mockSearch).toHaveBeenCalledTimes(1);
     expect(mockSearch).toHaveBeenCalledWith({
@@ -57,7 +57,7 @@ describe('DashboardSearch', () => {
   it('should call api with updated query on query change', async () => {
     setup();
 
-    const input = await screen.findByPlaceholderText('Search dashboards by name');
+    const input = await screen.findByPlaceholderText('Поиск приборных панелей');
     await act((async () => {
       await fireEvent.input(input, { target: { value: 'Test' } });
       jest.runAllTimers();

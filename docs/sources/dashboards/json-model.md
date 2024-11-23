@@ -25,7 +25,7 @@ When a user creates a new dashboard, a new dashboard JSON object is initialized 
 {
   "id": null,
   "uid": "cLV5GDCkz",
-  "title": "New dashboard",
+  "title": "Новая приборная панель",
   "tags": [],
   "style": "dark",
   "timezone": "browser",

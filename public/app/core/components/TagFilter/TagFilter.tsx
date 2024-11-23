@@ -34,7 +34,7 @@ export const TagFilter: FC<Props> = ({
   hideValues,
   isClearable,
   onChange,
-  placeholder = 'Отфильтровать по тэгу',
+  placeholder = 'Фильтр по тэгу',
   tagOptions,
   tags,
   width,
