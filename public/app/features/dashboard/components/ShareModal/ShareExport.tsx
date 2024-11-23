@@ -91,19 +91,19 @@ export class ShareExport extends PureComponent<Props, State> {
       <div className="share-modal-body">
         <div className="share-modal-header">
           <div className="share-modal-content">
-            <p className="share-modal-info-text">Export this dashboard.</p>
-            <Field label="Export for sharing externally">
+            <p className="share-modal-info-text">Экспортировать приборную панель</p>
+            <Field label="Экспортировать для стороннего использования">
               <Switch value={shareExternally} onChange={this.onShareExternallyChange} />
             </Field>
             <div className="gf-form-button-row">
               <Button variant="primary" onClick={this.onSaveAsFile}>
-                Save to file
+                Сохранить в файл
               </Button>
               <Button variant="secondary" onClick={this.onViewJson}>
-                View JSON
+                Просмотр JSON
               </Button>
               <Button variant="secondary" onClick={onDismiss}>
-                Cancel
+                Отмена
               </Button>
             </div>
           </div>

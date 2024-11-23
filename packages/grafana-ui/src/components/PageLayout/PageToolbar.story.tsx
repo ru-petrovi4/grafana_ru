@@ -17,7 +17,7 @@ export const Examples = () => {
   return (
     <VerticalGroup>
       <StoryExample name="With non clickable title">
-        <PageToolbar pageIcon="bell" title="Dashboard">
+        <PageToolbar pageIcon="bell" title="Приборная панель">
           <ToolbarButton icon="panel-add" />
           <ToolbarButton icon="sync">Sync</ToolbarButton>
         </PageToolbar>

@@ -20,9 +20,9 @@ export const DashboardActions: FC<Props> = ({ folderId, isEditor, canEdit }) => 
 
   return (
     <HorizontalGroup spacing="md" align="center">
-      {canEdit && <LinkButton href={actionUrl('new')}>New Dashboard</LinkButton>}
-      {!folderId && isEditor && <LinkButton href="dashboards/folder/new">New Folder</LinkButton>}
-      {canEdit && <LinkButton href={actionUrl('import')}>Import</LinkButton>}
+      {canEdit && <LinkButton href={actionUrl('new')}>Новая приборная панель</LinkButton>}
+      {!folderId && isEditor && <LinkButton href="dashboards/folder/new">Новая папка</LinkButton>}
+      {canEdit && <LinkButton href={actionUrl('import')}>Импортировать</LinkButton>}
     </HorizontalGroup>
   );
 };
