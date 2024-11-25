@@ -52,7 +52,9 @@ export const copyPanel = (panel: PanelModel) => {
   }
 
   store.set(LS_PANEL_COPY_KEY, JSON.stringify(saveModel));
-  appEvents.emit(AppEvents.alertSuccess, ['Panel copied. Open Add Panel to paste']);
+  appEvents.emit(AppEvents.alertSuccess, [
+    'Виджет скопирован. Нажмите кнопку "Добавить виджет" в верхней части панели, что бы вставить скопированный виджет.',
+  ]);
 };
 
 export const sharePanel = (dashboard: DashboardModel, panel: PanelModel) => {

@@ -176,7 +176,7 @@ export const AddPanelWidgetUnconnected: React.FC<Props> = ({ panel, dashboard, u
               {copiedPanelPlugins.length === 1 && (
                 <div onClick={() => onPasteCopiedPanel(copiedPanelPlugins[0])}>
                   <Icon name="clipboard-alt" size="xl" />
-                  Paste panel from clipboard
+                  Вставить виджет из буфера обмена
                 </div>
               )}
             </div>
