@@ -241,10 +241,10 @@ export function RichHistoryCard(props: Props) {
       />
       <div className={styles.commentButtonRow}>
         <Button onClick={onUpdateComment} aria-label="Submit button">
-          Save comment
+          Сохранить комментарий
         </Button>
         <Button variant="secondary" onClick={onCancelUpdateComment}>
-          Cancel
+          Отмена
         </Button>
       </div>
     </div>

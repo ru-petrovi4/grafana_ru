@@ -39,7 +39,7 @@ export const SaveDashboardForm: React.FC<SaveDashboardFormProps> = ({ dashboard,
           <div className="gf-form-group">
             {hasTimeChanged && (
               <Checkbox
-                label="Save current time range as dashboard default"
+                label="Сохранить текущий временной диапазон как диапазон по умолчанию"
                 name="saveTimerange"
                 ref={register}
                 aria-label={selectors.pages.SaveDashboardModal.saveTimerange}
@@ -47,7 +47,7 @@ export const SaveDashboardForm: React.FC<SaveDashboardFormProps> = ({ dashboard,
             )}
             {hasVariableChanged && (
               <Checkbox
-                label="Save current variable values as dashboard default"
+                label="Сохранить текущие значения переменных как значения по умолчанию"
                 name="saveVariables"
                 ref={register}
                 aria-label={selectors.pages.SaveDashboardModal.saveVariables}
@@ -55,15 +55,20 @@ export const SaveDashboardForm: React.FC<SaveDashboardFormProps> = ({ dashboard,
             )}
             {(hasVariableChanged || hasTimeChanged) && <div className="gf-form-group" />}
 
-            <TextArea name="message" ref={register} placeholder="Add a note to describe your changes..." autoFocus />
+            <TextArea
+              name="message"
+              ref={register}
+              placeholder="Добавьте описание произведенных изменений..."
+              autoFocus
+            />
           </div>
 
           <HorizontalGroup>
             <Button type="submit" aria-label={selectors.pages.SaveDashboardModal.save}>
-              Save
+              Сохранить
             </Button>
             <Button variant="secondary" onClick={onCancel}>
-              Cancel
+              Отмена
             </Button>
           </HorizontalGroup>
         </>
