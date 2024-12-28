@@ -281,7 +281,7 @@ const Footer = memo<Props>(({ onClose, onApply }) => {
         Применить
       </Button>
       <Button variant="secondary" onClick={onClose}>
-        Cancel
+        Отмена
       </Button>
     </div>
   );

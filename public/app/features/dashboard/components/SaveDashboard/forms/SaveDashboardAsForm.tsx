@@ -15,7 +15,7 @@ const getSaveAsDashboardClone = (dashboard: DashboardModel) => {
   const clone: any = dashboard.getSaveModelClone();
   clone.id = null;
   clone.uid = '';
-  clone.title += ' Copy';
+  clone.title += ' Копия';
   clone.editable = true;
   clone.hideControls = false;
 
@@ -41,7 +41,7 @@ export const SaveDashboardAsForm: React.FC<SaveDashboardFormProps & { isNew?: bo
   onSuccess,
 }) => {
   const defaultValues: SaveDashboardAsFormDTO = {
-    title: `${dashboard.title} Copy`,
+    title: `${dashboard.title} Копия`,
     $folder: {
       id: dashboard.meta.folderId,
       title: dashboard.meta.folderTitle,
@@ -51,7 +51,7 @@ export const SaveDashboardAsForm: React.FC<SaveDashboardFormProps & { isNew?: bo
 
   const validateDashboardName = (getFormValues: () => SaveDashboardAsFormDTO) => async (dashboardName: string) => {
     if (dashboardName && dashboardName === getFormValues().$folder.title?.trim()) {
-      return 'Dashboard name cannot be the same as folder';
+      return 'Имя приборной панели не может совпадать с именем папки';
     }
     try {
       await validationSrv.validateNewDashboardName(getFormValues().$folder.id, dashboardName);
@@ -90,7 +90,7 @@ export const SaveDashboardAsForm: React.FC<SaveDashboardFormProps & { isNew?: bo
     >
       {({ register, control, errors, getValues }) => (
         <>
-          <Field label="Dashboard name" invalid={!!errors.title} error={errors.title?.message}>
+          <Field label="Имя приборной панели" invalid={!!errors.title} error={errors.title?.message}>
             <Input
               name="title"
               ref={register({
@@ -100,7 +100,7 @@ export const SaveDashboardAsForm: React.FC<SaveDashboardFormProps & { isNew?: bo
               autoFocus
             />
           </Field>
-          <Field label="Folder">
+          <Field label="Папка">
             <InputControl
               as={FolderPicker}
               control={control}
@@ -111,15 +111,15 @@ export const SaveDashboardAsForm: React.FC<SaveDashboardFormProps & { isNew?: bo
               enableCreateNew
             />
           </Field>
-          <Field label="Copy tags">
+          <Field label="Скопировать метки">
             <Switch name="copyTags" ref={register} />
           </Field>
           <HorizontalGroup>
             <Button type="submit" aria-label="Save dashboard button">
-              Save
+              Сохранить
             </Button>
             <Button variant="secondary" onClick={onCancel}>
-              Cancel
+              Отмена
             </Button>
           </HorizontalGroup>
         </>

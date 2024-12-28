@@ -25,18 +25,18 @@ export const RowOptionsForm: FC<Props> = ({ repeat, title, onUpdate, onCancel })
     >
       {({ register }) => (
         <>
-          <Field label="Title">
+          <Field label="Заголовок">
             <Input name="title" ref={register} type="text" />
           </Field>
 
-          <Field label="Repeat for">
+          <Field label="Повторять для">
             <RepeatRowSelect repeat={newRepeat} onChange={onChangeRepeat} />
           </Field>
 
           <HorizontalGroup>
-            <Button type="submit">Update</Button>
+            <Button type="submit">Обновить</Button>
             <Button variant="secondary" onClick={onCancel}>
-              Cancel
+              Отмена
             </Button>
           </HorizontalGroup>
         </>

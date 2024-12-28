@@ -27,12 +27,12 @@ export const removePanel = (dashboard: DashboardModel, panel: PanelModel, ask: b
     const confirmText = panel.alert ? 'YES' : undefined;
 
     appEvents.emit(CoreEvents.showConfirmModal, {
-      title: 'Remove Panel',
-      text: 'Are you sure you want to remove this panel?',
+      title: 'Удаление виджета',
+      text: 'Вы уверены, что хотите удалить этот виджет?',
       text2: text2,
       icon: 'trash-alt',
       confirmText: confirmText,
-      yesText: 'Remove',
+      yesText: 'Удалить',
       onConfirm: () => removePanel(dashboard, panel, false),
     });
     return;

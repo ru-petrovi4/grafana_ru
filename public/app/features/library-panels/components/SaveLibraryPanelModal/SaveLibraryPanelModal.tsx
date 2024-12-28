@@ -76,12 +76,12 @@ export const SaveLibraryPanelModal: React.FC<Props> = ({
         <Input
           className={styles.dashboardSearch}
           prefix={<Icon name="search" />}
-          placeholder="Search affected dashboards"
+          placeholder="Поиск связанных приборных панелей"
           value={searchString}
           onChange={(e) => setSearchString(e.currentTarget.value)}
         />
         {dashState.loading ? (
-          <p>Loading connected dashboards...</p>
+          <p>Загрузка приборных панелей...</p>
         ) : (
           <table className={styles.myTable}>
             <thead>
@@ -107,13 +107,13 @@ export const SaveLibraryPanelModal: React.FC<Props> = ({
               });
             }}
           >
-            Update all
+            Обновить все
           </Button>
           <Button variant="secondary" onClick={onDismiss}>
-            Cancel
+            Отмена
           </Button>
           <Button variant="destructive" onClick={discardAndClose}>
-            Discard
+            Отказаться от изменений
           </Button>
         </HorizontalGroup>
       </div>

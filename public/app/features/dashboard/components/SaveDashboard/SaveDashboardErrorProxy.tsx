@@ -95,10 +95,10 @@ const ConfirmPluginDashboardSaveModal: React.FC<SaveDashboardModalProps> = ({ on
               onDismiss();
             }}
           >
-            Overwrite
+            Перезаписать
           </Button>
           <Button variant="secondary" onClick={onDismiss}>
-            Cancel
+            Отмена
           </Button>
         </HorizontalGroup>
       </div>

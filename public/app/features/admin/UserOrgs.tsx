@@ -231,23 +231,23 @@ export class AddToOrgModal extends PureComponent<AddToOrgModalProps, AddToOrgMod
       <Modal
         className={styles.modal}
         contentClassName={styles.modalContent}
-        title="Add to an organization"
+        title="Добавление в команду"
         isOpen={isOpen}
         onDismiss={this.onCancel}
       >
-        <Field label="Organisation">
+        <Field label="Команда">
           <OrgPicker onSelected={this.onOrgSelect} />
         </Field>
-        <Field label="Role">
+        <Field label="Роль">
           <OrgRolePicker value={role} onChange={this.onOrgRoleChange} />
         </Field>
         <Container padding="md">
           <HorizontalGroup spacing="md" justify="center">
             <Button variant="primary" onClick={this.onAddUserToOrg}>
-              Add to organisation
+              Добавить в команду
             </Button>
             <Button variant="secondary" onClick={this.onCancel}>
-              Cancel
+              Отмена
             </Button>
           </HorizontalGroup>
         </Container>

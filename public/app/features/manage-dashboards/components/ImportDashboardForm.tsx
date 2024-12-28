@@ -143,7 +143,7 @@ export const ImportDashboardForm: FC<Props> = ({
           {getButtonText(errors)}
         </Button>
         <Button type="reset" variant="secondary" onClick={onCancel}>
-          Cancel
+          Отмена
         </Button>
       </HorizontalGroup>
     </>

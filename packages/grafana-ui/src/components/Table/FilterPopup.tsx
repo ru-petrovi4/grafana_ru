@@ -56,16 +56,16 @@ export const FilterPopup: FC<Props> = ({ column: { preFilteredRows, filterValue,
           <HorizontalGroup spacing="lg">
             <HorizontalGroup>
               <Button size="sm" onClick={onFilter}>
-                Ok
+                Готово
               </Button>
               <Button size="sm" variant="secondary" onClick={onCancel}>
-                Cancel
+                Отмена
               </Button>
             </HorizontalGroup>
             {clearFilterVisible && (
               <HorizontalGroup>
                 <Button variant="link" size="sm" onClick={onClearFilter}>
-                  Clear filter
+                  Очистить фильтр
                 </Button>
               </HorizontalGroup>
             )}

@@ -60,11 +60,11 @@ export const SaveProvisionedDashboardForm: React.FC<SaveDashboardFormProps> = ({
         />
         <HorizontalGroup>
           <CopyToClipboard text={() => dashboardJSON} elType={Button} onSuccess={onCopyToClipboardSuccess}>
-            Copy JSON to clipboard
+            Скопировать JSON в буфер обмена
           </CopyToClipboard>
           <Button onClick={saveToFile}>Save JSON to file</Button>
           <Button variant="secondary" onClick={onCancel}>
-            Cancel
+            Отмена
           </Button>
         </HorizontalGroup>
       </VerticalGroup>

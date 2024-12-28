@@ -28,7 +28,13 @@ export const DeleteLibraryPanelModal: FC<Props> = ({ libraryPanel, onDismiss, on
   const done = loadingState === LoadingState.Done;
 
   return (
-    <Modal className={styles.modal} title="Delete library panel" icon="trash-alt" onDismiss={onDismiss} isOpen={true}>
+    <Modal
+      className={styles.modal}
+      title="Удаление виджета из библиотеки"
+      icon="trash-alt"
+      onDismiss={onDismiss}
+      isOpen={true}
+    >
       {!done ? <LoadingIndicator /> : null}
       {done ? (
         <div>
@@ -37,10 +43,10 @@ export const DeleteLibraryPanelModal: FC<Props> = ({ libraryPanel, onDismiss, on
 
           <HorizontalGroup>
             <Button variant="destructive" onClick={onConfirm} disabled={connected}>
-              Delete
+              Удалить
             </Button>
             <Button variant="secondary" onClick={onDismiss}>
-              Cancel
+              Отмена
             </Button>
           </HorizontalGroup>
         </div>

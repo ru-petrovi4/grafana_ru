@@ -19,11 +19,11 @@ export const AddLibraryPanelModal: React.FC<Props> = ({ isOpen = false, panel, i
   const { saveLibraryPanel } = usePanelSave();
 
   return (
-    <Modal title="Add this panel to the panel library" isOpen={isOpen} onDismiss={props.onDismiss}>
-      <Field label="Library panel name">
+    <Modal title="Добавление виджета в библиотеку" isOpen={isOpen} onDismiss={props.onDismiss}>
+      <Field label="Имя библиотечного виджета">
         <Input name="name" value={panelTitle} onChange={(e) => setPanelTitle(e.currentTarget.value)} />
       </Field>
-      <Field label="Save in folder" description="Library panel permissions are derived from the folder permissions">
+      <Field label="Сохранить в папку" description="Library panel permissions are derived from the folder permissions">
         <FolderPicker onChange={({ id }) => setFolderId(id)} initialFolderId={initialFolderId} />
       </Field>
 
@@ -37,7 +37,7 @@ export const AddLibraryPanelModal: React.FC<Props> = ({ isOpen = false, panel, i
           Добавить виджет из библиотеки
         </Button>
         <Button variant="secondary" onClick={props.onDismiss}>
-          Cancel
+          Отмена
         </Button>
       </div>
     </Modal>
